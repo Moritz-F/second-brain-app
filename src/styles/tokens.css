@@ -1,0 +1,91 @@
+/* ============================================================
+   Second Brain App – Design Tokens v2 (Redesign, Dez. 2026)
+   Farben in OKLCH entworfen, hier als sRGB-Hex.
+   Primitive → Semantik. In Figma als Variables anlegen
+   (Collections: "Primitives" und "Semantic", Mode Light).
+   ============================================================ */
+
+:root {
+  /* ---------- Primitives: Neutral (kühles Graphit, h 255) ---------- */
+  --neutral-0:   #FFFFFF;
+  --neutral-25:  #FBFCFD;
+  --neutral-50:  #F3F5F8;
+  --neutral-100: #EBEDF0;
+  --neutral-200: #DBDEE3;
+  --neutral-300: #C3C8CD;
+  --neutral-500: #7B8187;
+  --neutral-600: #5E646B;
+  --neutral-700: #424850;
+  --neutral-900: #1F252C;
+  --neutral-950: #14191F;
+
+  /* ---------- Primitives: CODE (gleiche Helligkeit/Chroma, nur Hue variiert) ---------- */
+  /* Capture · Ocker h75 (Nachfolger des alten Gelbs) */
+  --capture-50:#FEF5EA; --capture-100:#FDEAD0; --capture-200:#F8D4A4;
+  --capture-500:#C07C00; --capture-600:#995C00; --capture-700:#814E00; --capture-900:#422700;
+  /* Organize · Grün h160 */
+  --organize-50:#EDFBF3; --organize-100:#D7F6E4; --organize-200:#B0EBCA;
+  --organize-500:#00A76C; --organize-600:#00834E; --organize-700:#006E42; --organize-900:#003821;
+  /* Distill · Blau h258 */
+  --distill-50:#EFF7FF; --distill-100:#DDEEFF; --distill-200:#BCDDFF;
+  --distill-500:#4E8CE6; --distill-600:#336ABB; --distill-700:#2C5A9D; --distill-900:#162E50;
+  /* Express · Beere h350 */
+  --express-50:#FFF2F8; --express-100:#FFE3F1; --express-200:#FFC7E2;
+  --express-500:#CD6199; --express-600:#A54477; --express-700:#8A3A64; --express-900:#471D33;
+
+  /* Inhaltsfarbe: Textmarker (nur im Notiztext, nie in der UI) */
+  --marker:#FCE98D; --marker-strong:#F5D240;
+  /* Feedback */
+  --danger-600:#C43F3E;
+
+  /* ---------- Semantic ---------- */
+  --bg-app:        var(--neutral-50);
+  --bg-surface:    var(--neutral-0);
+  --bg-sunken:     var(--neutral-100);
+  --bg-hover:      rgba(29,26,21,.05);
+  --bg-selected:   rgba(29,26,21,.08);
+  --border-subtle: var(--neutral-200);
+  --border-strong: var(--neutral-300);
+  --text-primary:  var(--neutral-900);   /* 15,6:1 auf Weiß, Graphit statt Schwarz */
+  --text-secondary:var(--neutral-700);   /*  8,5:1 */
+  --text-tertiary: var(--neutral-600);   /*  5,8:1 – kleinste erlaubte Textfarbe */
+  --text-disabled: var(--neutral-500);   /*  nur für Nicht-Text / große Schrift */
+  --action-primary-bg: var(--neutral-900);
+  --action-primary-fg: var(--neutral-0);
+  --focus-ring:    var(--distill-600);
+
+  /* CODE semantisch: accent = Markierung/Icon, tint = Fläche, text = Text auf tint */
+  --capture-accent: var(--capture-500);  --capture-tint: var(--capture-50);  --capture-text: var(--capture-700);
+  --organize-accent:var(--organize-500); --organize-tint:var(--organize-50); --organize-text:var(--organize-700);
+  --distill-accent: var(--distill-500);  --distill-tint: var(--distill-50);  --distill-text: var(--distill-700);
+  --express-accent: var(--express-500);  --express-tint: var(--express-50);  --express-text: var(--express-700);
+
+  /* ---------- Typografie ---------- */
+  --font-ui:      'Atkinson Hyperlegible Next', system-ui, sans-serif;
+  --font-content: 'Newsreader Variable', 'Newsreader', Georgia, serif;
+  --font-mono:    'Atkinson Hyperlegible Mono', ui-monospace, monospace;
+
+  /* UI-Skala (Atkinson Hyperlegible Next) – 7 Stufen statt 15 */
+  --type-ui-title:   600 20px/28px var(--font-ui);   /* Seitentitel in der UI   */
+  --type-ui-heading: 600 15px/22px var(--font-ui);   /* Abschnitt, Karte        */
+  --type-ui-body:    400 14px/20px var(--font-ui);   /* Standard-UI             */
+  --type-ui-label:   500 13px/18px var(--font-ui);   /* Buttons, Navigation     */
+  --type-ui-caption: 400 12px/16px var(--font-ui);   /* Metadaten               */
+  --type-ui-section: 600 12px/16px var(--font-ui);   /* Sektionslabel, normale Schreibweise */
+  --type-ui-kbd:     500 11px/16px var(--font-mono); /* nur Tastenkürzel; Zahlen: UI-Schrift mit tabular-nums */
+
+  /* Inhalts-Skala (Newsreader) – nur für Notizinhalt */
+  --type-note-title:   500 36px/42px var(--font-content);
+  --type-note-h2:      500 24px/32px var(--font-content);
+  --type-note-body:    400 18px/30px var(--font-content);
+  --type-note-summary: 400 20px/30px var(--font-content);  /* Kernaussage, kursiv */
+  --measure: 66ch;
+
+  /* ---------- Raum, Form, Tiefe ---------- */
+  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-5:20px;
+  --space-6:24px; --space-8:32px; --space-10:40px; --space-12:48px; --space-16:64px;
+  --radius-s:6px; --radius-m:10px; --radius-l:14px; --radius-full:999px;
+  --shadow-float: 0 1px 2px rgba(17,15,11,.06), 0 8px 24px rgba(17,15,11,.10);
+  --shadow-drag:  0 2px 4px rgba(17,15,11,.08), 0 16px 40px rgba(17,15,11,.18);
+  --target-min: 32px;  /* Desktop; Mobile 44px */
+}

@@ -1,0 +1,77 @@
+/* ============================================================
+   Dunkler Modus. Aktiv über data-theme="dark" auf <html>.
+   Neutral-Skala ist gespiegelt: 0 = Fläche, 950 = hellster Wert.
+   CODE-Skalen: Tints werden dunkel getönt, Textstufen hell.
+   ============================================================ */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --neutral-0:   #171B21;
+  --neutral-25:  #1B2027;
+  --neutral-50:  #101318;
+  --neutral-100: #232930;
+  --neutral-200: #2E353E;
+  --neutral-300: #414953;
+  --neutral-500: #7E8690;
+  --neutral-600: #9CA4AD;
+  --neutral-700: #BEC5CC;
+  --neutral-900: #E8EBEF;
+  --neutral-950: #F5F7F9;
+
+  --capture-50:#241C11; --capture-100:#332714; --capture-200:#56401C;
+  --capture-500:#E3A33A; --capture-600:#A86A0A; --capture-700:#F2C374; --capture-900:#FBE3BC;
+  --organize-50:#0F231A; --organize-100:#143022; --organize-200:#1E4C36;
+  --organize-500:#33C58A; --organize-600:#12875A; --organize-700:#84E1B8; --organize-900:#CBF5E1;
+  --distill-50:#131E33; --distill-100:#172844; --distill-200:#243F69;
+  --distill-500:#6FA5F1; --distill-600:#3C72C4; --distill-700:#A9CAF8; --distill-900:#DAE8FD;
+  --express-50:#2A1621; --express-100:#381C2C; --express-200:#5A2B47;
+  --express-500:#E27FB3; --express-600:#B04C83; --express-700:#F3B2D5; --express-900:#FADAEB;
+
+  /* Marker durchscheinend, damit heller Text lesbar bleibt */
+  --marker: rgba(245, 210, 64, 0.30);
+  --marker-strong: #D9B52E;
+  --danger-600: #F07170;
+
+  --bg-hover: rgba(255, 255, 255, 0.06);
+  --bg-selected: rgba(255, 255, 255, 0.10);
+  --shadow-float: 0 1px 2px rgba(0,0,0,.3), 0 10px 30px rgba(0,0,0,.45);
+  --shadow-drag: 0 2px 4px rgba(0,0,0,.35), 0 18px 44px rgba(0,0,0,.55);
+  --elevated: #262D36;
+}
+:root { --elevated: var(--neutral-950); }
+
+[data-theme='dark'] .topbar { background: rgba(23, 27, 33, 0.88); }
+[data-theme='dark'] .float-bar,
+[data-theme='dark'] .toast,
+[data-theme='dark'] .para-tip,
+[data-theme='dark'] .para-tip::before,
+[data-theme='dark'] .bm-tip,
+[data-theme='dark'] .tip-scale span { background: var(--elevated); }
+[data-theme='dark'] .float-bar,
+[data-theme='dark'] .toast,
+[data-theme='dark'] .para-tip,
+[data-theme='dark'] .bm-tip { box-shadow: 0 0 0 1px rgba(255,255,255,.08), var(--shadow-float); }
+[data-theme='dark'] .chip-place,
+[data-theme='dark'] .chip-place .para-dot { color: var(--neutral-0); }
+[data-theme='dark'] .btn-primary kbd { border-color: rgba(0,0,0,.18); color: rgba(0,0,0,.55); }
+[data-theme='dark'] .btn-primary { box-shadow: 0 1px 2px rgba(0,0,0,.4); }
+[data-theme='dark'] .btn-primary:hover { box-shadow: 0 6px 18px rgba(0,0,0,.5); }
+[data-theme='dark'] .mode-mark .note-body ::selection { background: rgba(245,210,64,.35); }
+[data-theme='dark'] .btn-outline.confirm { background: rgba(240,113,112,.12); }
+[data-theme='dark'] .icard-del:hover { background: rgba(240,113,112,.14); }
+[data-theme='dark'] .drop-overlay { background: rgba(36, 28, 17, 0.88); }
+[data-theme='dark'] .modal-scrim,
+[data-theme='dark'] .scrim { background: rgba(0, 0, 0, 0.55); }
+[data-theme='dark'] .icard:hover { box-shadow: 0 6px 20px -10px rgba(0,0,0,.6); }
+[data-theme='dark'] .demo-step.on { box-shadow: 0 0 0 1px var(--distill-200); }
+[data-theme='dark'] .layer-scan { mix-blend-mode: screen; }
+[data-theme='dark'] .bm-col i { background: var(--neutral-300); }
+[data-theme='dark'] .bm-col i.b { background: var(--neutral-700); }
+[data-theme='dark'] .bm-col i.m { background: var(--marker-strong); }
+[data-theme='dark'] .bm-group.inbox .bm-col i { background: var(--capture-200); }
+[data-theme='dark'] .brainmap { background: linear-gradient(180deg, var(--neutral-25), var(--neutral-0)); }
+
+/* Weicher Wechsel zwischen hell und dunkel */
+.theme-fade, .theme-fade *, .theme-fade *::before, .theme-fade *::after {
+  transition: background-color .35s ease, border-color .35s ease, color .35s ease, fill .35s ease !important;
+}
+[data-theme='dark'] .theme-pill { background: var(--neutral-300); box-shadow: none; }
