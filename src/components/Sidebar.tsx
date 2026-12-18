@@ -327,6 +327,16 @@ export function Sidebar() {
             </AnimatePresence>
           </div>
         </div>
+        {import.meta.env.PROD && (
+          <details className="demo-note">
+            <summary>Konzept-Demo aus meiner Bachelorarbeit. <span className="demo-link">Datenschutz</span></summary>
+            <p>
+              Deine Notizen werden nur in diesem Browser gespeichert (localStorage) und nirgendwohin übertragen. Es gibt kein
+              Tracking, keine Cookies und keine externen Schriften oder Dienste. Die Seite wird über GitHub Pages ausgeliefert,
+              dabei verarbeitet GitHub technisch bedingt deine IP-Adresse.
+            </p>
+          </details>
+        )}
       </aside>
     </HoverCtx.Provider>
   )

@@ -4,6 +4,8 @@ Bestehende Notizen-Apps wie Notion oder Obsidian *können* die Second-Brain-Meth
 
 Diese App entstand aus meiner Bachelorarbeit im Medieningenieur-Studium an der FH Kiel (2025). Dort habe ich das Konzept nutzerzentriert entwickelt: Interviews, Personas, Wireframes, Usability-Tests und High-Fidelity-Mockups in Figma. Hier ist die Weiterentwicklung als lauffähige Web-App.
 
+**[Live-Demo ansehen](https://moritz-f.github.io/second-brain-app/)** (läuft im Browser und lässt sich als App installieren)
+
 ![Startseite](docs/startseite.png)
 
 ## Die Idee
@@ -27,14 +29,18 @@ Heller und dunkler Modus:
 
 ## Ausprobieren
 
-Voraussetzung: eine aktuelle LTS-Version von [Node.js](https://nodejs.org).
+**Online:** [moritz-f.github.io/second-brain-app](https://moritz-f.github.io/second-brain-app/). In Chrome oder Edge lässt sich die Demo über das Installieren-Symbol in der Adressleiste als App einrichten. Änderungen kommen beim nächsten Öffnen automatisch an, eine Neuinstallation ist nicht nötig.
+
+Die App bringt Demo-Notizen mit und speichert alles nur lokal im Browser (localStorage). Nichts wird an einen Server übertragen, es gibt kein Tracking und keine externen Dienste. **Einstellungen → Demo zurücksetzen** stellt den Ausgangszustand wieder her.
+
+**Lokal:** Voraussetzung ist eine aktuelle LTS-Version von [Node.js](https://nodejs.org).
 
 ```bash
 npm install
 npm run dev
 ```
 
-Dann http://localhost:5180 öffnen. Die App bringt Demo-Notizen mit und speichert alles lokal im Browser (localStorage). **Einstellungen → Demo zurücksetzen** stellt den Ausgangszustand wieder her.
+Dann http://localhost:5180 öffnen.
 
 Tastatur: `N` neue Notiz, `Strg K` Suche, `1` bis `4` wechselt den CODE-Bereich, in der Inbox `1` bis `4` oder `Enter` zum Einordnen.
 
@@ -45,6 +51,7 @@ Tastatur: `N` neue Notiz, `Strg K` Suche, `1` bis `4` wechselt den CODE-Bereich,
 - Design-Tokens als CSS-Variablen (`src/styles/tokens.css`), heller und dunkler Modus
 - Schriften lokal über Fontsource: Atkinson Hyperlegible Next, Newsreader, Atkinson Hyperlegible Mono
 - Keine Server-Komponente, keine Konten, keine Daten verlassen den Browser
+- Installierbare Web-App (Manifest und Service Worker, Netz zuerst, offline nutzbar), automatisch über GitHub Actions auf GitHub Pages veröffentlicht
 
 | Datei | Inhalt |
 |---|---|

@@ -2773,3 +2773,24 @@ html, body { overflow: hidden; }
 .theme-seg button > span:not(.theme-pill) { position: relative; z-index: 1; }
 .theme-pill { position: absolute; inset: 0; border-radius: 7px; background: var(--bg-surface); box-shadow: 0 1px 2px rgba(0,0,0,.12); }
 .pop-title.second { margin-top: 14px; }
+
+/* ============================================================
+   Online-Version (GitHub Pages): Hinweis Konzept-Demo und Datenschutz
+   ============================================================ */
+.demo-note {
+  margin: 6px 10px 0;
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--text-tertiary);
+}
+.demo-note summary {
+  cursor: pointer;
+  list-style: none;
+}
+.demo-note summary::-webkit-details-marker { display: none; }
+.demo-note .demo-link {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.demo-note summary:hover .demo-link { color: var(--text-primary); }
+.demo-note p { margin: 6px 0 0; }
