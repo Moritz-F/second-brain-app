@@ -4,7 +4,7 @@ Bestehende Notizen-Apps wie Notion oder Obsidian *können* die Second-Brain-Meth
 
 Diese App entstand aus meiner Bachelorarbeit im Medieningenieur-Studium an der FH Kiel (2025). Dort habe ich das Konzept nutzerzentriert entwickelt: Interviews, Personas, Wireframes, Usability-Tests und High-Fidelity-Mockups in Figma. Hier ist die Weiterentwicklung als lauffähige Web-App.
 
-**[Live-Demo ansehen](https://moritz-f.github.io/second-brain-app/)** (läuft im Browser und lässt sich als App installieren)
+**[Live-Demo ansehen](https://moritz-f.github.io/second-brain-app/)** (läuft direkt im Browser, ohne Installation)
 
 ![Startseite](docs/startseite.png)
 
@@ -29,11 +29,25 @@ Heller und dunkler Modus:
 
 ## Ausprobieren
 
-**Online:** [moritz-f.github.io/second-brain-app](https://moritz-f.github.io/second-brain-app/). In Chrome oder Edge lässt sich die Demo über das Installieren-Symbol in der Adressleiste als App einrichten. Änderungen kommen beim nächsten Öffnen automatisch an, eine Neuinstallation ist nicht nötig.
+Einfach den Link öffnen: **[moritz-f.github.io/second-brain-app](https://moritz-f.github.io/second-brain-app/)**. Die App läuft vollständig im Browser, mehr braucht es nicht.
 
 Die App bringt Demo-Notizen mit und speichert alles nur lokal im Browser (localStorage). Nichts wird an einen Server übertragen, es gibt kein Tracking und keine externen Dienste. **Einstellungen → Demo zurücksetzen** stellt den Ausgangszustand wieder her.
 
-**Lokal:** Voraussetzung ist eine aktuelle LTS-Version von [Node.js](https://nodejs.org).
+### Optional: als App installieren
+
+Wer möchte, kann die Demo als App mit eigenem Icon und eigenem Fenster einrichten. Neue Versionen kommen beim nächsten Öffnen automatisch an, eine Neuinstallation ist nie nötig.
+
+| Browser | So geht's |
+|---|---|
+| Chrome, Edge | Installieren-Symbol rechts in der Adressleiste |
+| Safari auf dem Mac | Menü Ablage → Zum Dock hinzufügen |
+| Safari auf iPhone und iPad | Teilen → Zum Home-Bildschirm |
+| Firefox unter Windows | Web-App-Symbol in der Adressleiste (ab Firefox 143, nicht in der Microsoft-Store-Version) |
+| Firefox auf Mac und Linux | Installieren wird noch nicht unterstützt, die Demo läuft dort einfach im Tab |
+
+### Für Entwickler: lokal starten
+
+Voraussetzung ist eine aktuelle LTS-Version von [Node.js](https://nodejs.org).
 
 ```bash
 npm install
@@ -42,7 +56,9 @@ npm run dev
 
 Dann http://localhost:5180 öffnen.
 
-Tastatur: `N` neue Notiz, `Strg K` Suche, `1` bis `4` wechselt den CODE-Bereich, in der Inbox `1` bis `4` oder `Enter` zum Einordnen.
+### Tastatur
+
+`N` neue Notiz, `Strg K` Suche, `1` bis `4` wechselt den CODE-Bereich, in der Inbox `1` bis `4` oder `Enter` zum Einordnen.
 
 ## Technik
 

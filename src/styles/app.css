@@ -2778,19 +2778,43 @@ html, body { overflow: hidden; }
    Online-Version (GitHub Pages): Hinweis Konzept-Demo und Datenschutz
    ============================================================ */
 .demo-note {
-  margin: 6px 10px 0;
-  font-size: 11px;
-  line-height: 1.4;
-  color: var(--text-tertiary);
+  margin: 8px 6px 0;
+  padding: 8px 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+  background: var(--bg-surface);
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--text-secondary);
 }
 .demo-note summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
   cursor: pointer;
   list-style: none;
 }
 .demo-note summary::-webkit-details-marker { display: none; }
+.demo-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.demo-badge::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--capture-accent);
+}
 .demo-note .demo-link {
   text-decoration: underline;
   text-underline-offset: 2px;
 }
 .demo-note summary:hover .demo-link { color: var(--text-primary); }
-.demo-note p { margin: 6px 0 0; }
+.demo-note summary:focus-visible { outline: 2px solid var(--text-primary); outline-offset: 3px; border-radius: 4px; }
+.demo-note p { margin: 8px 0 0; }
