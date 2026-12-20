@@ -1102,13 +1102,13 @@ kbd {
   background: var(--distill-600);
 }
 .btn-distill:hover:not(:disabled) {
-  background: var(--distill-700);
+  background: var(--distill-600);
 }
 .btn-capture {
   background: var(--capture-600);
 }
 .btn-capture:hover {
-  background: var(--capture-700);
+  background: var(--capture-600);
 }
 .btn-capture.idle {
   opacity: 0.55;
@@ -1125,7 +1125,7 @@ kbd {
   min-width: 96px;
 }
 .btn-express:hover {
-  background: var(--express-700);
+  background: var(--express-600);
 }
 .btn-express.done {
   background: var(--organize-600);
